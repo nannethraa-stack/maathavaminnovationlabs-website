@@ -113,3 +113,48 @@ body{background:#f2f6fb;color:#101b31}
  .hero-image{animation:rise-in .9s .12s ease-out both}
  @keyframes rise-in{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
 }
+
+
+/* PHASE 3 — remove all warm neutrals; crisp white / ice / electric teal */
+:root{
+ --ink:#101b31;--paper:#ffffff;--white:#ffffff;--muted:#52647a;
+ --line:#dce7f1;--accent:#13d6c5;--gold:#13a9e8;
+}
+html,body{background:#fff!important;color:#101b31}
+.hero,.page-hero{background:#0b1730!important;color:#fff}
+.recognition{background:#e7faff!important}
+.section,.section[style],.dark-section{background:#fff!important;color:#101b31}
+.section:nth-of-type(even){background:#f0f8ff!important}
+.section-head>p,.copy p,.intro-grid p,.domain-row p,
+.photo-feature p,.contact-grid p{color:#52647a!important}
+.section h2 em,.section-head h2 em,.cta-band h2 em,
+.photo-feature h2 em{color:#009eaa!important}
+.eyebrow{color:#008f9e!important}
+.hero .eyebrow,.page-hero .eyebrow,.image-band .eyebrow{color:#53f2df!important}
+.hero h1 em,.page-hero h1 em{color:#b8ff63!important}
+.hero .lead{color:#e6f3ff!important}
+.hero-copy>p:not(.eyebrow):not(.lead){color:#b9c9dd!important}
+.domain-list{border-color:#d8e6f2!important}
+.domain-row{border-color:#d8e6f2!important}
+.domain-row:hover{background:#eafaff!important}
+.domain-row .num{color:#009eaa!important}
+.domain-row img,.photo-mosaic img{filter:saturate(1.22) contrast(1.04)!important}
+.image-band{background:#092e4d!important;color:#fff!important}
+.image-band .copy p{color:#d7e8f5!important}
+.image-band .copy h2 em{color:#b8ff63!important}
+.dark-section{background:#eaf6ff!important}
+.principle{background:#fff!important;border-color:#d5e5f1!important}
+.principle b{color:#009eaa!important}
+.principle p{color:#52647a!important}
+.cta-band{background:#b8ff63!important;color:#10243a!important}
+.cta-band .eyebrow{color:#126a70!important}
+.cta-band h2{color:#10243a!important}
+.cta-band h2 em{color:#007e91!important}
+.footer{background:#08142b!important;color:#d5e2f0!important}
+.recognition p{color:#46647a!important}
+.recognition strong{color:#092d47!important}
+.button.primary,.links .cta{background:#b8ff63!important;color:#10243a!important;border:0!important}
+.secondary{border-color:#8db5d1!important;color:#fff!important}
+@media(max-width:850px){
+ .section:nth-of-type(even){background:#f0f8ff!important}
+}
