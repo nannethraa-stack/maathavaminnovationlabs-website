@@ -230,3 +230,36 @@ html,body{background:#fff!important;color:#10283b}
  .domain-row{grid-template-columns:28px 1fr!important}
  .domain-row p{grid-column:2}
 }
+
+
+/* PHASE 5 — technology page redesign: visual editorial flow, not text blocks */
+.technology-page main{background:#f4f8fa}
+.technology-page .page-hero{padding:118px 0 110px;min-height:470px;display:flex;align-items:center}
+.technology-page .page-hero .wrap{width:min(1180px,calc(100% - 72px))}
+.technology-page .page-hero h1{max-width:980px;font-size:clamp(58px,8vw,104px);line-height:.98}
+.technology-page .page-hero p{max-width:650px;font-size:18px}
+.technology-page .section{padding:0!important;background:#f4f8fa!important}
+.technology-page .photo-feature{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:0;align-items:stretch;min-height:520px;border-bottom:1px solid #cbdde3}
+.technology-page .photo-feature>img{width:100%;height:520px;min-height:520px;object-fit:cover;filter:saturate(1.12);box-shadow:none}
+.technology-page .photo-feature>div{align-self:center;padding:65px clamp(35px,6vw,95px);position:relative}
+.technology-page .photo-feature>div:before{content:"";position:absolute;left:0;top:50%;width:4px;height:78px;transform:translateY(-50%);background:#e97861}
+.technology-page .photo-feature .eyebrow{font-size:11px;letter-spacing:.16em;color:#087f8c!important}
+.technology-page .photo-feature h2{font-size:clamp(38px,4.2vw,60px);line-height:1.04;max-width:520px;margin:18px 0 22px}
+.technology-page .photo-feature p:not(.eyebrow){font-size:16px;line-height:1.85;max-width:470px;color:#526b7b!important}
+.technology-page .photo-feature:nth-of-type(odd){grid-template-columns:.92fr 1.08fr}
+.technology-page .photo-feature:nth-of-type(odd)>img{order:2}
+.technology-page .photo-feature:nth-of-type(odd)>div{order:1}
+.technology-page .photo-feature:nth-of-type(odd)>div:before{background:#087f8c}
+.technology-page .section.dark-section{padding:85px 0!important;background:#10364c!important;color:#fff!important}
+.technology-page .dark-section .section-head{margin:0;align-items:center}
+.technology-page .dark-section .section-head h2{color:#fff}
+.technology-page .dark-section .section-head h2 em{color:#f18a72!important}
+.technology-page .dark-section .section-head>p{color:#d4e4e9!important;font-size:16px;max-width:560px}
+.technology-page .cta-band{background:#087f8c!important}
+@media(max-width:850px){
+ .technology-page .page-hero{min-height:0;padding:80px 0}
+ .technology-page .photo-feature,.technology-page .photo-feature:nth-of-type(odd){grid-template-columns:1fr;min-height:0}
+ .technology-page .photo-feature>img,.technology-page .photo-feature:nth-of-type(odd)>img{order:0;height:330px;min-height:330px}
+ .technology-page .photo-feature>div,.technology-page .photo-feature:nth-of-type(odd)>div{order:1;padding:38px 26px 48px}
+ .technology-page .photo-feature>div:before{top:42px;left:0;transform:none;height:48px}
+}
