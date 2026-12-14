@@ -1,16 +1,23 @@
-# Maathavam website redesign — Phase 1 preview
+# Maathavam website redesign — multi-page review preview
 
-This folder contains an isolated homepage design preview. It does not replace the production root `index.html`, and its page is marked `noindex, nofollow`.
+This is an isolated review build on `website-redesign/phase-1`. The production root `index.html`, existing assets, and `main` branch have not been changed. Every page in this preview is marked `noindex, nofollow`.
 
-## Preview
-The file is `redesign/index.html`. It reuses the existing logo assets and is intentionally self-contained so it can be reviewed without adding a framework, CMS, build step or paid dependency.
+## Pages
+- `index.html` — homepage and positioning
+- `about.html` — company overview and DPIIT recognition details
+- `technology.html` — three broad technology domains
+- `partnerships.html` — research, engineering, industry and commercial pathways
+- `contact.html` — contact route and safe initial-disclosure guidance
+- `site.css` — shared styles for the supporting pages
 
-## Design intent
+## Design and content principles
 - Position Maathavam as an independent technology origination company.
-- Present the DPIIT recognition details supplied for the company accurately.
-- Explain the three broad technology domains without claiming concepts are validated products.
-- Explain the origination-to-partnership approach.
-- Keep the existing static-site architecture and low operating cost.
+- Describe concepts as concepts; do not imply validation, clinical efficacy, product readiness, patents, partnerships or commercial availability.
+- Keep proprietary invention details out of public-facing copy.
+- Retain a lightweight static-site architecture without a framework, CMS, database or paid dependency.
+- Use accessible navigation, responsive layouts, descriptive page titles and metadata.
 
-## Before production
-The preview must be reviewed for design, copy, mobile behaviour, accessibility, legal accuracy, contact/enquiry handling, canonical URLs, redirects, metadata, sitemap and hosting behaviour. Do not deploy this folder to the production domain as-is. Production homepage and privacy page remain unchanged on `main`.
+## Before any production launch
+Review visual design on desktop and mobile; verify the DPIIT certificate number/date against the original certificate; confirm legal entity and contact details; test all links and enquiry routes; review privacy wording; then prepare production SEO metadata, canonical URLs, structured data, sitemap, robots rules and redirects. Confirm the actual AWS origin, deployment method, cache behaviour and rollback plan before deploying.
+
+This preview is not connected to the production domain and must not be deployed as-is.
