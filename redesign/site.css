@@ -263,3 +263,37 @@ html,body{background:#fff!important;color:#10283b}
  .technology-page .photo-feature>div,.technology-page .photo-feature:nth-of-type(odd)>div{order:1;padding:38px 26px 48px}
  .technology-page .photo-feature>div:before{top:42px;left:0;transform:none;height:48px}
 }
+
+
+/* DPIIT recognition identity — factual text treatment, not an imitation government seal */
+.recognition{background:#eaf4f5!important;border-top:1px solid #d4e4e8;border-bottom:1px solid #d4e4e8}
+.recognition .recognition-inner{min-height:148px;display:grid;grid-template-columns:112px 1fr auto;align-items:center;gap:30px;padding-top:20px;padding-bottom:20px}
+.recognition-mark{width:96px;height:96px;border:1px solid #087f8c;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#0b3549;position:relative;text-align:center;line-height:1.1}
+.recognition-mark:before{content:"";position:absolute;inset:5px;border:1px solid #087f8c55}
+.recognition-mark-top,.recognition-mark-bottom{font:8px var(--mono);letter-spacing:.12em}
+.recognition-mark-main{font:800 27px var(--display);letter-spacing:-.06em;margin:4px 0}
+.recognition-copy .eyebrow{margin:0 0 8px;color:#087f8c!important}
+.recognition-copy strong{display:block;font:700 clamp(22px,2.5vw,30px) var(--display);letter-spacing:-.045em;color:#102f43}
+.recognition-copy>p:last-child{margin:4px 0 0;color:#526b7b;font-size:13px}
+.recognition-note{font:10px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#54727e}
+.recognition-about{background:#eaf4f5!important}
+.recognition-about-inner{display:grid;grid-template-columns:1fr 1fr;gap:10%;align-items:center}
+.recognition-about h2{font-size:clamp(38px,4.5vw,58px)}
+.recognition-about h2 em{color:#087f8c!important}
+.recognition-about-statement{font:500 23px/1.55 var(--serif);color:#173e50!important}
+.recognition-about-inner p:not(.eyebrow){color:#526b7b}
+@media(max-width:850px){
+ .recognition .recognition-inner{grid-template-columns:76px 1fr;gap:18px}
+ .recognition-mark{width:72px;height:72px}
+ .recognition-mark-main{font-size:21px}
+ .recognition-note{grid-column:2}
+ .recognition-about-inner{grid-template-columns:1fr;gap:20px}
+}
+@media(max-width:520px){
+ .recognition .recognition-inner{grid-template-columns:62px 1fr;gap:14px}
+ .recognition-mark{width:60px;height:60px}
+ .recognition-mark-top,.recognition-mark-bottom{font-size:6px}
+ .recognition-mark-main{font-size:18px}
+ .recognition-copy strong{font-size:20px}
+ .recognition-note{font-size:8px}
+}
