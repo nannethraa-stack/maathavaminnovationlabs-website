@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.maathavaminnovationlabs.com/sitemap.xml
+Sitemap: https://maathavaminnovationlabs.com/sitemap.xml
